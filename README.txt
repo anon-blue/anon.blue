@@ -27,7 +27,7 @@ u   sws   CAo Nim Ma        zc       CAO NI MA
                                                                                 
                                                                                 
                                                                                 
-                                    aqqaaaaaAa                                  
+                                   aqqaaaaaAa                                   
                                                                                 
                                                                                 
                                                                                 
