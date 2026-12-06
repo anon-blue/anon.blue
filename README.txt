@@ -17,9 +17,9 @@ j].strip():j+=1             r.append((i,j-i))             i=j         else:i+=1
 for st,ln in r:         if ln>=n and st>=t:return st     for st,ln in r:        
  if ln>=n:return st     return None def w(t,w=W):     o=[]     for pa in t.repla
 ce("\r\n","\n").split("\n"):         pa=pa.rstrip()         if not pa:o.append("
-");continue         if len(pa)<=w:o.append(pa);continue         c=""         for
- wd in pa.split(" "):             while len(wd)>w:                 if c:o.append
-(c);c=""                 o.append(wd[:w])                 wd=wd[w:]             
+");continue         if len(pa)<=w:ffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffeddferfewfrtfgdfcdfcdsffffffffffffffffjuughthtrhht
+trjtyu567765e7456  fqaED13W123125R345T325                 wd=wd[w:]             
 ca=wd if not c else c+" "+wd             if len(ca)<=w:c=ca             else:o.a
 ppend(c);c=wd         if c:o.append(c)     return o def m():     s=s()     c=inp
 ut()     br=int(input())     d=float(input())     y=input().lower()=="y"     rn=
