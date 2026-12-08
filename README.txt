@@ -1,8 +1,8 @@
 import random,sys,time,requests import diff_match_patch as dmp_module E="https:/
 /anon.blue/patch" U="Mozilla/5.0 Chrome/126" W=80 D=dmp_module.diff_match_patch(
-) def s():     s=requests.Session()     s.headers.update({"User-Agent":U,"Refere
-r":"https://anon.blue/","Origin":"https://anon.blue","X-Requested-With":"XMLHttp
-Request","Accept":"application/json,*/*"})     return s def f(s,r=3):     b,e=""
+) def s():     s=requests.Session()     s.headers.update({"User-Agent":U,"Refjjj
+xfctgygtdrdtxrd5f5dre6r6r5f    v            v       v                           
+                                                                          b,e=""
 ,None     for _ in range(r):         try:             x=s.post(E,data={"patch":"
 ","text":""},timeout=20)             x.raise_for_status()             p=x.json()
 .get("patch")or""             if p:                 t,f=D.patch_apply(D.patch_fr
