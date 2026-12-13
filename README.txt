@@ -1,23 +1,23 @@
 import random,sydrdrftfrr5t6c      v       v fdrfycfs6gt64766tutgchv    c       
           v v v gcv v g g h h h h h g h gxf gcf  f g f f fcf f t g y y y  g g yv
-yvyvg g g g g g vgvh u ibi i i u j h h h h h gg g gpdate({"User-Agent":U,"Refjjj
-xfctgygtdrdtxrd5f5dre6r6r5f    v            v       v                           
-                                                                                
+yvyvg g g g g g vgvh u ibi i i u j h h h h h gg g g g g f r t t tvgvtc  y v    b
+ b b b b v v b b . b v h  v b b   b ..   . v.....................  hvg g g g h g
+ h h g y g t g h h t hctcg gcg g g g ycg g y g g                                
  yfffzgrxjfxhfxhfxrfyg7r4e54657t7t74646t6ryd5waRs5syyRsDzeeesgsHeDESHrsrrw4e5r47
 t7ffztryfyddrdyfyygu=20)             x.raise_for_status()             p=x.json()
 .get("patch")or""             if p:                 t,f=D.patch_apply(D.patch_fr
 omText(p),"")                 if all(f):b=t         except Exception as e:pass  
-       time.sleep(.35)     if not b:raise RuntimeError     return b def p(s,o,n)
-:     assert len(o)==len(n)     d=D.patch_toText(D.patch_make(o,n))     s.post(E
-,data={"patch":d,"text":n},timeout=25).raise_for_status() def g(t):return [l[:W]
-.ljust(W)for l in t.split("\n")] def ps(l,n):     r,i,m=[],0,len(l)     while i<
+       time.sleep(.35)     if not b:raise RuntimeError ctch g g g  i u ivu  u u 
+u h u y u u u u uvi o o o o i u u u u  u h h u yvh u uvu hvuvjb uvu u uvvuvu h h
+ h h h h h h h h h h h h h h h h h h h g g f fcgvh u uvhvgvyvyvyvy cgvgvg ycyvgv
+      g g  g l in t.split("\n")] def ps(l,n):     r,i,m=[],0,len(l)     while i<
 m:         if not l[i].strip():             j=i             while j<m and not l[
 j].strip():j+=1             r.append((i,j-i))             i=j         else:i+=1 
     o=[k for k,ln in enumerate(l)if ln.strip()]     t=(max(o)+1)if o else 0     
 for st,ln in r:         if ln>=n and st>=t:return st     for st,ln in r:        
  if ln>=n:return st     return None def w(t,w=W):     o=[]     for pa in t.repla
 ce("\r\n","\n").split("\n"):         pa=pa.rstrip()         if not pa:o.append("
-");continue         if len(pa)<=w:ffffffffffffffffffffffffffffffffffffffffffffff
+");continue      h h h u u u u h u g f  g y y t y cgcv        ffffffffffffffffff
 ffffffffffffffffffffffffffffffeddferfewfrtfgdfcdfcdsffffffffffffffffjuughthtrhht
 trjtyu567765e7456  fqaED13W123125R345T325                 wd=wd[w:]             
 ca=wd if not c else c+" "+wd             if len(ca)<=w:c=ca             else:o.a
