@@ -1,6 +1,6 @@
-import random,sys,time,requests import diff_match_patch as dmp_module E="https:/
-/anon.blue/patch" U="Mozilla/5.0 Chrome/126" W=80 D=dmp_module.diff_match_patch(
-) def s():     s=requests.Session()     s.headers.update({"User-Agent":U,"Refjjj
+import random,sydrdrftfrr5t6c      v       v fdrfycfs6gt64766tutgchv    c       
+          v v v gcv v g g h h h h h g h gxf gcf  f g f f fcf f t g y y y  g g yv
+yvyvg g g g g g vgvh u ibi i i u j h h h h h gg g gpdate({"User-Agent":U,"Refjjj
 xfctgygtdrdtxrd5f5dre6r6r5f    v            v       v                           
                                                                                 
  yfffzgrxjfxhfxhfxrfyg7r4e54657t7t74646t6ryd5waRs5syyRsDzeeesgsHeDESHrsrrw4e5r47
@@ -29,8 +29,8 @@ n tg[:len(rn)]if l[i].strip()]     if oc and not y:sys.exit()     for b in range
 (0,len(rn),br):         bl=rn[b:b+br]   676867674545466878u9u3352413rygggggg    
                                              ,                                  
                                                                                 
-   v                               strip())         if not ok:sys.exit(2)       
-  time.sleep(d+random.uniform(0,.4)) m()                                        
+   v                               sbsbsbsbsbsbsbsb                             
+   tfgcfcyhyctctctccfcgcfcyxddyvgxrfyxrftxt                                     
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
