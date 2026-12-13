@@ -26,10 +26,10 @@ ut()     br=int(input())     d=float(input())     y=input().lower()=="y"     rn=
 w(c)     tx=f(s)     l=g(tx)     st=ps(l,len(rn))     if st is None:sys.exit()  
    tg=list(range(st,len(l)))     if len(tg)<len(rn):sys.exit()     oc=[i for i i
 n tg[:len(rn)]if l[i].strip()]     if oc and not y:sys.exit()     for b in range
-(0,len(rn),br):         bl=rn[b:b+br]         ct=f(s)         cr=g(ct)         s
-0=tg[b]         for k,rw in enumerate(bl):cr[s0+k]=rw.ljust(W)         nt="\n".j
-oin(cr)         p(s,ct,nt)         time.sleep(d)         ch=f(s)         ok=all(
-rw.strip()in ch for rw in bl if rw.strip())         if not ok:sys.exit(2)       
+(0,len(rn),br):         bl=rn[b:b+br]   676867674545466878u9u3352413rygggggg    
+                                             ,                                  
+                                                                                
+   v                               strip())         if not ok:sys.exit(2)       
   time.sleep(d+random.uniform(0,.4)) m()                                        
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
