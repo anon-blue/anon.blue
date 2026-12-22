@@ -28,9 +28,9 @@ w(c)     tx=f(s)     l=g(tx)     st=ps(l,len(rn))     if st is None:sys.exit()
 n tg[:len(rn)]if l[i].strip()]     if oc and not y:sys.exit()     for b in range
 (0,len(rn),br):         bl=rn[b:b+br]   676867674545466878u9u3352413rygggggg    
                                              ,                                  
-                                                                                
-   v                               sbsbsbsbsbsbsbsb                             
-   tfgcfcyhyctctctccfcgcfcyxddyvgxrfyxrftxt                                     
+                                                            auughdxguwgdxhiajhkl
+n l;_)(fpwq09rhnvjgdjsbvjbdsjvb cklzxnkjfklefvmlrokfgslm,v; m,zxc.,.zx,,mzm,.xmc
+,znxjkfieuufgreuig;klNVp;dfmn;lvgxrfyxrftxt                                     
 6778916778916778916778916778916778916778""""lllp""""lllLLPPPPAAAAAP77891677891  
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
