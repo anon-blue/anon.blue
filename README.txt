@@ -9,7 +9,7 @@ t7ffztryfyddrdyfyygu=20)             x.raise_for_status()             p=x.json()
 omText(p),"")                 if all(f):b=t         except Exception as e:pass  
        time.sleep(.35)     if not b:raise RuntimeError ctch g 55555555555555555 
 u h u y u u u u uvi o o o o i u u u u  u h h u yvh u uvu hvuvjb uvu u uvvuvu h h
- h h h h h h h h h h h h h h h h h h h g g f fcgvh u uvhvgvyvyvyvy cgvgvg ycyvgv
+ h h h h h h h h hhhjhhhhhmhhujyuuih h g g f fcgvh u uvhvgvyvyvyvy cgvgvg ycyvgv
       g g  g l in t.split("\n")] def ps(l,n):     r,i,m=[],0,len(l)     while i<
 m:         if not l[i].strip():             j=i             while j<m and not l[
 j].strip():j+=1             r.append((i,j-i))             i=j         else:i+=1 
