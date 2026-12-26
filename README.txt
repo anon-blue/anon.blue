@@ -19,7 +19,7 @@ for st,ln in r:         if ln>=n and st>=t:return st     for st,ln in r:
 ce("\r\n","\n").split("\n"):         pa=pa.rstrip()         if not pa:o.append("
 ");continue      h h h u u u u h u g f  g y y t y cgcv         v v bffffffffffff
 ffffffffffffffffffffffffffffffeddferfewfrtfgdfcdfcdsffffffffffffffffjuughthtrhht
-trjtyu567765e7456  fqaED13W123125R345T325                 wd=wd[w:]             
+trjtyu567765e7456  fqaEDsdfgsdgsdgsdgsdgdgdgs             wd=wd[w:]             
 ca=wd if not c else c+" "+wd             if len(ca)<=w:c=ca             else:o.a
 ppend(c);c=wd         if c:o.append(c)     return o def m():     s=s()     c=inp
 ut()     br=int(input())     d=float(input())     y=input().lower()=="y"     rn=
