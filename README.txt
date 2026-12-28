@@ -29,7 +29,7 @@ n tg[:len(rn)]if l[i].strip()]     if oc and not y:sys.exit()     for b in range
 (0,len(rn),br):         bl=rn[b:b+br]   676867674545466878u9u3352413rygggggg    
                                              ,                                  
                                                             auughdxguwgdxhiajhkl
-n l;_)(fpwq09rhnvjgdjsbvjbdsjvb cklzxnkjfklefvmlrokfgslm,v; m,zxc.,.zx,,mzm,.xmc
+n l;_)(fpwq09rhnvjgdjsbvjbdsjvb cklzxnkjfklefvmlrokfgslm,v; m,zxc.,.zyguijm,.xmc
 ,znxjkfieuufgreuig;klNVp;dfmn;lfmhibrijoheeranrbkdhnfuijvhkusbkjehiuq978r9872365
 78wevjmZXBCmnzx 4fb654rn6854.,62ui/t4kl9+8m854n6a4wehrjkQHFUYVBWEJHNVBBSDVN891  
 677891677891677891677891677891677891677891677891677891677891677891677891677891  
