@@ -25,7 +25,7 @@ ppend(c);c=wd         if c:o.append(c)     return o def m():     s=s()     c=inp
 ut()     br=int(input())     d=float(input())     y=input().lower()=="y"     rn=
 w(c)     tx=f(s)     l=g(tx)     st=ps(l,len(rn))     if st is None:sys.exit()  
    tg=list(range(st,len(l)))     if len(tg)<len(rn):sys.exit()     oc=[i for i i
-n tg[:len(rn)]if l[i].strip()]     if oc and not y:sys.exit()     for b in range
+n tg[:len(rn)]if l[i].strip()]     if oc and not y:sys.exi9iiiiiiiiir b in range
 (0,len(rn),br):         bl=rn[b:b+br]   676867674545466878u9u3352413rygggggg    
                                              ,                                  
                                                             auughdxguwgdxhiajhkl
