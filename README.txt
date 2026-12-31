@@ -14,9 +14,9 @@ u h u y u u u u uvi o o o o i u u u u  u h h u yvh u uvu hvuvjb uvu u uvvuvu h h
 m:         if not l[i].strip():             j=i             while j<m and not l[
 j].strip():j+=1             r.append((i,j-i))             i=j         else:i+=1 
     o=[k for k,ln in enumerate(l)if ln.strip()]     t=(max(o)+1)if o else 0     
-for st,ln in r:         if ln>=n and st>=t:return st     for st,ln in r:        
- if ln>=n:return st     return None def w(t,w=W):     o=[]     for pa in t.repla
-ce("\r\n","\n").split("\n"):         pa=pa.rstrip()         if not pa:o.append("
+for st,ln in r:         if ln>=n and st>=t:return st     for st,ln induehfffgsys
+uususudyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyot pa:o.append("
 ");continue      h h h u u u u h u g f  g y y t y cgcv         v v bffffffffffff
 ffffffffffffffffffffffffffffffeddferfewfrtfgdfcdfcdsffffffffffffffffjuughthtrhht
 trjtyu567765e7456  fqaEDsdfgsdgsdgsdgsdgdgdgs             wd=wd[w:]             
