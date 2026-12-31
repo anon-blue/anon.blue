@@ -16,10 +16,10 @@ j].strip():j+=1             r.append((i,j-i))             i=j         else:i+=1
     o=[k for k,ln in enumerate(l)if ln.strip()]     t=(max(o)+1)if o else 0     
 for st,ln in r:         if ln>=n and st>=t:return st     for st,ln induehfffgsys
 uususudyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
-yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyot pa:o.append("
-");continue      h h h u u u u h u g f  g y y t y cgcv         v v bffffffffffff
-ffffffffffffffffffffffffffffffeddferfewfrtfgdfcdfcdsffffffffffffffffjuughthtrhht
-trjtyu567765e7456  fqaEDsdfgsdgsdgsdgsdgdgdgs             wd=wd[w:]             
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
 ca=wd if not c else c+" "+wd             if len(ca)<=w:c=ca             else:o.a
 ppend(c);c=wd         if c:o.append(c)     return o def m():     s=s()     c=inp
 ut()     br=int(input())     d=float(input())     y=input().lower()=="y"     rn=
